@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WiFi Sharing Setup - Ajadiya Manish Portfolio</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .ip-address {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 20px 0;
+            border: 2px solid #007bff;
+        }
+        .step {
+            background: #f8f9fa;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #007bff;
+        }
+        .step h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        .device-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .device-link {
+            background: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        .device-link:hover {
+            background: #0056b3;
+            color: white;
+            text-decoration: none;
+        }
+        .qr-code {
+            text-align: center;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        .status {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #c3e6cb;
+            margin: 20px 0;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #ffeaa7;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 WiFi Portfolio Sharing Setup</h1>
+        
+        <div class="status">
+            ✅ <strong>Server Status:</strong> Apache is running and configured for WiFi sharing!
+        </div>
+
+        <div class="ip-address">
+            🌍 Your Local Network IP: <span id="localIP">192.168.1.14</span>
+        </div>
+
+        <div class="step">
+            <h3>📱 Access from Same WiFi Network</h3>
+            <p>Anyone connected to the same WiFi network can access your portfolio using these links:</p>
+            
+            <div class="device-links">
+                <a href="http://192.168.1.14/" class="device-link" target="_blank">
+                    💻 Desktop/Laptop<br>
+                    http://192.168.1.14/
+                </a>
+                <a href="http://192.168.1.14/" class="device-link" target="_blank">
+                    📱 Mobile/Tablet<br>
+                    http://192.168.1.14/
+                </a>
+                <a href="http://192.168.1.14/wifi-sharing-instructions.html" class="device-link" target="_blank">
+                    📋 This Instructions Page<br>
+                    Share This Link
+                </a>
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>🔧 Setup Steps Completed</h3>
+            <ul>
+                <li>✅ Apache web server is running</li>
+                <li>✅ Firewall configured (ports 80, 443 open)</li>
+                <li>✅ Portfolio files are in /var/www/html/</li>
+                <li>✅ Server name configured</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>📋 How to Share with Others</h3>
+            <ol>
+                <li><strong>Make sure</strong> both devices are on the same WiFi network</li>
+                <li><strong>Share the IP address:</strong> 192.168.1.14</li>
+                <li><strong>Tell them to visit:</strong> http://192.168.1.14/ in their browser</li>
+                <li><strong>Alternative:</strong> Share this instructions page link</li>
+            </ol>
+        </div>
+
+        <div class="qr-code">
+            <h3>📱 QR Code for Easy Sharing</h3>
+            <p>Generate a QR code for: <code>http://192.168.1.14/</code></p>
+            <p>Use any QR code generator online and paste the above URL</p>
+        </div>
+
+        <div class="warning">
+            ⚠️ <strong>Important Notes:</strong>
+            <ul>
+                <li>This only works on the same WiFi network</li>
+                <li>IP address may change if router restarts</li>
+                <li>For internet access, you'll need proper hosting</li>
+                <li>Keep your firewall settings secure</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>🌐 Alternative Access Methods</h3>
+            <div class="device-links">
+                <a href="http://localhost/" class="device-link">
+                    🏠 Localhost (This Device Only)<br>
+                    http://localhost/
+                </a>
+                <a href="http://127.0.0.1/" class="device-link">
+                    🔗 IP Address (This Device)<br>
+                    http://127.0.0.1/
+                </a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; color: #666;">
+            <p>Portfolio by <strong>Ajadiya Manish</strong> | Full-Stack Developer</p>
+            <p>📧 ajadiyamanish111@gmail.com | 📱 +91 7862957438</p>
+        </div>
+    </div>
+
+    <script>
+        // Auto-detect and update IP address if possible
+        document.addEventListener('DOMContentLoaded', function() {
+            // You can update this manually if IP changes
+            const currentIP = '192.168.1.14';
+            document.getElementById('localIP').textContent = currentIP;
+            
+            // Update all links with current IP
+            const links = document.querySelectorAll('a[href*="192.168.1.14"]');
+            links.forEach(link => {
+                const currentHref = link.getAttribute('href');
+                link.setAttribute('href', currentHref.replace('192.168.1.14', currentIP));
+            });
+        });
+
+        // Test network connectivity
+        function testConnection() {
+            fetch('/')
+                .then(response => {
+                    if (response.ok) {
+                        console.log('✅ Server is accessible');
+                    }
+                })
+                .catch(error => {
+                    console.log('❌ Server connection issue:', error);
+                });
+        }
+
+        testConnection();
+    </script>
+</body>
+</html>
